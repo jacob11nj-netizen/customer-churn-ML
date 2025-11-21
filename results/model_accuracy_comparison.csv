@@ -1,0 +1,4 @@
+Model,Accuracy
+Random Forest,0.62
+Logistic Regression,0.62
+XGBoost,0.58
